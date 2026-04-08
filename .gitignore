@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Generated vector store (run ingest.py to rebuild)
+chroma_db/
+
+# PDF syllabus (copyrighted, add your own)
+*.pdf
+
+# Claude Code internal files
+.claude/
